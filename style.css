@@ -1,0 +1,73 @@
+/* Basic layout and typography */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f3f6fa; color: #192b41; font-family: Arial, sans-serif; line-height: 1.5; }
+header { background: #142b49; color: white; padding: 18px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.brand { font-size: 22px; font-weight: bold; }
+.brand span { font-size: 13px; font-weight: normal; color: #bed0e5; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: #e7effa; text-decoration: none; font-size: 14px; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 1160px; margin: 28px auto; padding: 0 20px; }
+section { margin-bottom: 24px; }
+h1, h2, p { margin-top: 0; }
+h2 { font-size: 22px; margin-bottom: 8px; }
+.hero { background: #203f65; color: white; padding: 35px; border-radius: 12px; border-left: 6px solid #51c6b4; }
+.eyebrow { color: #9ce2d6; font-size: 12px; letter-spacing: 2px; font-weight: bold; }
+.hero h1 { max-width: 650px; font-size: 36px; margin: 10px 0; line-height: 1.2; }
+.hero p { color: #d9e6f6; margin-bottom: 22px; }
+.button, button { display: inline-block; background: #245fb9; color: white; border: 0; padding: 10px 16px; border-radius: 6px; font-size: 14px; cursor: pointer; text-decoration: none; font-weight: bold; }
+.button:hover, button:hover { background: #194b98; }
+.hero .button { background: #e3f6f2; color: #153d39; }
+.hero .button:hover { background: #bfe9df; }
+/* Dashboard cards */
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.card { background: white; border: 1px solid #dbe3ed; border-top: 4px solid #245fb9; border-radius: 8px; padding: 17px; }
+.card p { font-size: 14px; color: #52637a; margin-bottom: 7px; }
+.card strong { font-size: 32px; color: #245fb9; }
+.card.green { border-top-color: #17805d; }
+.card.green strong { color: #17805d; }
+.card.orange { border-top-color: #b56b12; }
+.card.orange strong { color: #b56b12; }
+.card.purple { border-top-color: #7452af; }
+.card.purple strong { color: #7452af; }
+/* Forms and filters */
+.panel { background: white; border: 1px solid #dbe3ed; border-radius: 10px; padding: 24px; }
+.muted { color: #5e6d80; font-size: 14px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0; }
+.wide { grid-column: span 2; }
+label { display: block; font-size: 14px; font-weight: bold; margin-bottom: 5px; }
+input, select, textarea { width: 100%; border: 1px solid #bfcbd9; border-radius: 6px; padding: 10px; font: inherit; font-size: 14px; background: white; color: #192b41; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #88b5f0; border-color: #245fb9; }
+textarea { resize: vertical; }
+.secondary { background: #e8eef5; color: #203f65; }
+.secondary:hover { background: #d8e3ef; }
+#message { margin: 10px 0 0; font-size: 14px; color: #176d50; }
+#message.error { color: #a82c39; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; margin: 20px 0 8px; }
+/* Records table */
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 740px; font-size: 14px; text-align: left; }
+th { background: #eaf0f7; color: #324862; }
+th, td { padding: 13px 10px; border-bottom: 1px solid #e1e7ef; vertical-align: top; }
+td { overflow-wrap: anywhere; }
+small { display: block; color: #5e6d80; margin-top: 4px; }
+.status { display: inline-block; padding: 4px 8px; font-size: 12px; border-radius: 4px; font-weight: bold; white-space: nowrap; }
+.Completed { background: #e0f3e9; color: #176d50; }
+.Ongoing { background: #fff0d7; color: #8a510a; }
+.Upcoming { background: #eee7fa; color: #6742a0; }
+.edit, .delete { font-size: 12px; padding: 6px 9px; margin: 0 4px 4px 0; }
+.delete { background: #fce8e8; color: #a82c39; }
+.delete:hover { background: #f7caca; }
+footer { text-align: center; padding: 20px; font-size: 13px; color: #d9e6f6; background: #142b49; }
+[hidden] { display: none !important; }
+/* Responsive design */
+@media (max-width: 700px) {
+    main { margin: 16px auto; padding: 0 12px; }
+    .hero, .panel { padding: 20px; }
+    .hero h1 { font-size: 29px; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .form-grid, .filters { grid-template-columns: 1fr; }
+    .wide { grid-column: span 1; }
+    nav { gap: 12px; }
+}

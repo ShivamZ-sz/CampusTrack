@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusTrack | Student Participation Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="brand">CampusTrack <span> / Student Portfolio</span></div>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#add">Add Activity</a>
+        <a href="#records">My Activities</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+<main>
+    <section class="hero" id="dashboard">
+        <div class="eyebrow">STUDENT PARTICIPATION PORTFOLIO</div>
+        <h1>Make every campus experience count.</h1>
+        <p>Organize workshops, competitions, volunteering and club activities in one place.</p>
+        <a class="button" href="#add">+ Add an activity</a>
+    </section>
+    <section class="summary">
+        <h2>Participation overview</h2>
+        <div class="cards">
+            <div class="card"><p>Total activities</p><strong id="total">0</strong></div>
+            <div class="card green"><p>Completed</p><strong id="completed">0</strong></div>
+            <div class="card orange"><p>Ongoing</p><strong id="ongoing">0</strong></div>
+            <div class="card purple"><p>Upcoming</p><strong id="upcoming">0</strong></div>
+        </div>
+    </section>
+    <section class="panel" id="add">
+        <h2 id="formTitle">Add an activity</h2>
+        <p class="muted">Enter the details of your campus participation.</p>
+        <form id="activityForm">
+            <div class="form-grid">
+                <div><label for="activityName">Activity name</label><input id="activityName" type="text" maxlength="80" placeholder="e.g. Python Workshop" required></div>
+                <div><label for="category">Category</label><select id="category" required><option value="">Select category</option><option>Workshop</option><option>Competition</option><option>Volunteering</option><option>Club Activity</option><option>Sports</option><option>Cultural</option><option>Other</option></select></div>
+                <div><label for="eventDate">Event date</label><input id="eventDate" type="date" required></div>
+                <div><label for="status">Status</label><select id="status" required><option>Upcoming</option><option>Ongoing</option><option>Completed</option></select></div>
+                <div><label for="role">Your role</label><input id="role" type="text" maxlength="60" placeholder="e.g. Participant" required></div>
+                <div><label for="organizer">Organizer</label><input id="organizer" type="text" maxlength="80" placeholder="e.g. Coding Club" required></div>
+                <div class="wide"><label for="notes">Achievement / notes (optional)</label><textarea id="notes" rows="2" maxlength="200" placeholder="What did you learn or achieve?"></textarea></div>
+            </div>
+            <button id="saveButton" type="submit">Add Activity</button>
+            <button class="secondary" id="cancelButton" type="button" onclick="resetForm()" hidden>Cancel Edit</button>
+            <p id="message" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+    <section class="panel" id="records">
+        <h2>My activities</h2>
+        <p class="muted">Search, filter and manage your participation records.</p>
+        <div class="filters">
+            <div><label for="search">Search by activity or organizer</label><input type="search" id="search" placeholder="Search activities..." oninput="showActivities()"></div>
+            <div><label for="filterCategory">Category</label><select id="filterCategory" onchange="showActivities()"><option value="All">All categories</option><option>Workshop</option><option>Competition</option><option>Volunteering</option><option>Club Activity</option><option>Sports</option><option>Cultural</option><option>Other</option></select></div>
+            <div><label for="filterStatus">Status</label><select id="filterStatus" onchange="showActivities()"><option value="All">All statuses</option><option>Upcoming</option><option>Ongoing</option><option>Completed</option></select></div>
+        </div>
+        <p id="recordCount" class="muted"></p>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Activity</th><th>Category</th><th>Date</th><th>Role / Organizer</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody id="activityList"></tbody>
+            </table>
+        </div>
+        <p id="empty" class="muted" hidden>No matching activities found.</p>
+    </section>
+    <section class="panel" id="about">
+        <h2>About CampusTrack</h2>
+        <p>CampusTrack is a student participation portfolio that helps students keep their campus activities together and view a simple progress summary.</p>
+        <p class="muted">This frontend prototype starts with sample records. Changes are kept in memory while the page is open and reset on refresh.</p>
+    </section>
+</main>
+<footer>CampusTrack &middot; The Shield &middot; CSE326 Internet Programming</footer>
+</body>
+</html>
