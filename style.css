@@ -12,7 +12,7 @@ main { max-width: 1160px; margin: 28px auto; padding: 0 20px; }
 section { margin-bottom: 24px; }
 h1, h2, p { margin-top: 0; }
 h2 { font-size: 22px; margin-bottom: 8px; }
-.hero { background: #203f65; color: white; padding: 35px; border-radius: 12px; border-left: 6px solid #51c6b4; }
+.hero { background: #FF0000; color: white; padding: 35px; border-radius: 12px; border-left: 6px solid #51c6b4; }
 .eyebrow { color: #9ce2d6; font-size: 12px; letter-spacing: 2px; font-weight: bold; }
 .hero h1 { max-width: 650px; font-size: 36px; margin: 10px 0; line-height: 1.2; }
 .hero p { color: #d9e6f6; margin-bottom: 22px; }
