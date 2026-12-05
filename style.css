@@ -6,7 +6,7 @@ header { background: #142b49; color: white; padding: 18px 5%; display: flex; jus
 .brand { font-size: 22px; font-weight: bold; }
 .brand span { font-size: 13px; font-weight: normal; color: #bed0e5; }
 nav { display: flex; flex-wrap: wrap; gap: 18px; }
-nav a { color: #e7effa; text-decoration: none; font-size: 14px; }
+nav a { color: #FF0000; text-decoration: none; font-size: 14px; }
 nav a:hover { text-decoration: underline; }
 main { max-width: 1160px; margin: 28px auto; padding: 0 20px; }
 section { margin-bottom: 24px; }
